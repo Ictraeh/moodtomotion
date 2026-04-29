@@ -1,0 +1,12 @@
+{
+  "name": "moodtomotion",
+  "private": true,
+  "description": "Mood → Motion live demo (standalone site)",
+  "scripts": {
+    "build": "node scripts/generate-mood-to-motion-map.mjs && node scripts/finish-public.mjs",
+    "start": "python3 serve-local.py"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}

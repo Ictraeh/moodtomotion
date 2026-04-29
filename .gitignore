@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+.env
+.env.*
+
+mood-to-motion-map-out/
+public/*
+!public/.gitkeep
+
+.vercel
