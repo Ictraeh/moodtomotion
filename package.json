@@ -1,0 +1,11 @@
+{
+  "name": "moodtomotion",
+  "private": true,
+  "description": "Mood → Motion demo — Designer’s Pandora Box bundle",
+  "scripts": {
+    "catalog:motion": "cd designers-pandora-box && npm run catalog:motion"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}

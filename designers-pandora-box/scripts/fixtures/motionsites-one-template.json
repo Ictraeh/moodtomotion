@@ -1,0 +1,9 @@
+{
+  "prompts": [
+    {
+      "id": "fixture-hero-4lanes",
+      "title": "Fixture Hero Four Lanes",
+      "prompt_text": "Build a hero with kinetic H1 using character split.\n\nUse Framer Motion stagger for inner sections.\n\nPrimary CTA button with hover scale and liquid-glass nav.\n\nFull-screen HLS video background with gradient overlay.\n\n```tsx\n// hero\n<motion.h1>Split text</motion.h1>\n<button onClick={() => {}}>CTA</button>\n```\n\n```css\n@keyframes fade-rise {\n  from { opacity: 0; transform: translateY(12px); }\n}\n.video-bg { object-fit: cover; }\n```"
+    }
+  ]
+}

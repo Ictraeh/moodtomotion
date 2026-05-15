@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "generatedAt": "2026-05-09T04:23:51.539Z",
+    "catalogOutputDir": "/Users/wenjiacreatie/Downloads/Templates PRD/moodtomotion/designers-pandora-box/motion-animations-catalog",
+    "designersPandoraBoxRoot": "/Users/wenjiacreatie/Downloads/Templates PRD/moodtomotion/designers-pandora-box",
+    "motionsitesResolvedPath": null,
+    "motionsitesFileFound": false,
+    "motionsitesPromptCount": 0,
+    "motionsitesTemplateCount": 0,
+    "motionsitesExpandedRowCount": 0,
+    "motionsitesIndexCount": 0,
+    "motionsitesMissingFromExport": [],
+    "reactBitsCount": 0,
+    "totalRows": 5,
+    "registryEnrichment": {
+      "skipped": true,
+      "enriched": 0,
+      "failed": 0,
+      "total": 0
+    },
+    "notes": [
+      "React Bits / Magic UI / Kokonut: prompt + code_* filled from official shadcn registry JSON (same source as doc “Code” tabs). Set ENRICH_REGISTRY=0 to skip network fetch.",
+      "MotionSites: each template expands into one row per active lane (text / element / special effects / background) with lane-scoped prompt excerpts and fenced code attribution. Set MOTIONSITES_JSON or DESIGNERS_PANDORA_BOX so the export is found.",
+      "CSV includes motionsites_template_id, motionsites_lane, motionsites_id (blank for non–MotionSites rows) so you can pivot/filter lanes in spreadsheets.",
+      "CSV may truncate very long code cells (CATALOG_CSV_MAX_CELL); JSON always holds the full enriched strings (subject to CATALOG_MAX_JS_CHARS / CATALOG_MAX_CSS_CHARS).",
+      "React Bits preview URLs use kebab-case paths — verify in browser (some components may move to Pro).",
+      "Override output directory with CATALOG_OUT_DIR (absolute path) if the catalog should land outside this repo clone."
+    ]
+  },
+  "rows": [
+    {
+      "id": "gsap:scrolltrigger-basics",
+      "source": "gsap.com",
+      "title": "GSAP ScrollTrigger — pin and scrub",
+      "animation_types": "element animation",
+      "prompt": "Use ScrollTrigger to pin a section, scrub a timeline tied to scroll position, and release on exit. Pair with gsap.to / from for transforms and opacity.",
+      "code_usage": "npm i gsap; register ScrollTrigger plugin; create timelines in useLayoutEffect or module scope.",
+      "code_javascript": "import gsap from 'gsap';\nimport { ScrollTrigger } from 'gsap/ScrollTrigger';\ngsap.registerPlugin(ScrollTrigger);\ngsap.to('.panel', { x: 400, scrollTrigger: { trigger: '.panel', scrub: true } });",
+      "code_css": "/* Layout: sections tall enough to scroll; overflow on container as needed */",
+      "interactive": "yes",
+      "preview_link": "https://gsap.com/docs/v3/Plugins/ScrollTrigger/",
+      "look_description": "Scroll-driven narrative sections, product storytelling, long-form landing pages.",
+      "style_description": "Professional motion tooling; imperative API."
+    },
+    {
+      "id": "animejs:stagger-grid",
+      "source": "animejs.com",
+      "title": "Anime.js — staggered grid reveal",
+      "animation_types": "element animation",
+      "prompt": "Animate a grid of cells with staggered delay, scale, and opacity for a choreographed entrance.",
+      "code_usage": "npm i animejs; import { animate, stagger } from 'animejs'; target DOM nodes or SVG.",
+      "code_javascript": "import { animate, stagger } from 'animejs';\nanimate('.cell', { opacity: [0, 1], scale: [0.8, 1], delay: stagger(40) });",
+      "code_css": "",
+      "interactive": "no",
+      "preview_link": "https://animejs.com/",
+      "look_description": "Modular staggered UI reveals, galleries, bento grids.",
+      "style_description": "Lightweight timeline-style API."
+    },
+    {
+      "id": "magicui:border-beam",
+      "source": "magicui.design",
+      "title": "Magic UI — Border Beam",
+      "animation_types": "special effects/component animation",
+      "prompt": "Animated gradient border trace around a card or button for highlight and focus.",
+      "code_usage": "npx shadcn@latest add https://magicui.design/r/border-beam.json (or Magic UI docs).",
+      "code_javascript": "See Magic UI registry JSON when ENRICH_REGISTRY=1.",
+      "code_css": "Often combines Tailwind with conic-gradient and keyframed rotation.",
+      "interactive": "no",
+      "preview_link": "https://magicui.design/docs/components/border-beam",
+      "look_description": "SaaS cards, pricing tiers, featured CTAs.",
+      "style_description": "Shadcn + Tailwind ecosystem."
+    },
+    {
+      "id": "kokonutui:gradient-button",
+      "source": "kokonutui.com",
+      "title": "Kokonut UI — gradient CTA",
+      "animation_types": "special effects/component animation; element animation",
+      "prompt": "Primary button with animated gradient border or fill and subtle hover scale.",
+      "code_usage": "Follow Kokonut install; add component via CLI or copy from registry.",
+      "code_javascript": "See Kokonut registry when ENRICH_REGISTRY=1.",
+      "code_css": "Tailwind utilities plus optional @keyframes for shimmer.",
+      "interactive": "yes",
+      "preview_link": "https://kokonutui.com/",
+      "look_description": "Marketing heroes, onboarding, checkout emphasis.",
+      "style_description": "Modern rounded UI, high contrast."
+    },
+    {
+      "id": "animate-ui:accordion-motion",
+      "source": "animate-ui.com",
+      "title": "Animate UI — accordion height",
+      "animation_types": "element animation; special effects/component animation",
+      "prompt": "Collapsible panel with height animation and optional chevron rotation using motion primitives.",
+      "code_usage": "Use Animate UI docs; typically Radix + motion or CSS grid 0fr→1fr trick.",
+      "code_javascript": "Implementation varies by primitive — see animate-ui.com.",
+      "code_css": "grid-template-rows, overflow-hidden, transition on grid.",
+      "interactive": "yes",
+      "preview_link": "https://animate-ui.com/",
+      "look_description": "FAQ, settings panels, nested navigation.",
+      "style_description": "Accessible disclosure patterns with motion."
+    }
+  ]
+}

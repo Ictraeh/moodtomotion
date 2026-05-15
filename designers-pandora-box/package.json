@@ -1,0 +1,11 @@
+{
+  "name": "moodtomotion",
+  "private": true,
+  "description": "Mood → Motion demo, motion catalog, and scripts — Designer’s Pandora Box bundle root",
+  "scripts": {
+    "catalog:motion": "node scripts/build-motion-animations-catalog.mjs"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
